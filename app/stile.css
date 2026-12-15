@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Significato di ogni colore: DESIGN.md */
+@theme {
+  --color-marca: #15803d;
+  --color-marca-scura: #14432a;
+  --color-marca-tenue: #e6f3ea;
+  --color-inchiostro: #17211b;
+  --color-tenue: #55615a;
+  --color-fondo: #f1f4f2;
+  --color-chat: #e7ece9;
+  --color-linea: #dce3de;
+  --color-bordo: #7b8881;
+  --color-pericolo: #b42318;
+  --color-pericolo-tenue: #fdecea;
+  --color-avviso: #7a4b00;
+  --color-avviso-tenue: #fdf0d2;
+}
+
+@layer base {
+  *, ::before, ::after { border-color: var(--color-linea); }
+  ::selection { background: #bfe3ca; }
+  :focus-visible { outline: 2px solid var(--color-marca); outline-offset: 2px; }
+  button { min-height: 2.75rem; min-width: 2.75rem; } /* 44 px: comodi col dito */
+  button:not(:disabled) { cursor: pointer; }
+  input, textarea { accent-color: var(--color-marca); caret-color: var(--color-marca); }
+  ::placeholder { color: var(--color-tenue); opacity: 1; }
+}
+
+@utility campo {
+  width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid var(--color-bordo);
+  border-radius: 0.625rem;
+  background: #fff;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem; /* sotto 16 px iPhone ingrandisce la pagina */
+  &:focus { border-color: var(--color-marca); outline: 2px solid var(--color-marca); outline-offset: -1px; }
+}
+
+@utility pulsante {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid var(--color-linea);
+  border-radius: 0.625rem;
+  background: #fff;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color 150ms;
+  &:hover:not(:disabled) { background: var(--color-fondo); }
+  &:disabled { opacity: 0.55; }
+}
+
+@utility pulsante-pieno {
+  border-color: transparent;
+  background: var(--color-marca);
+  color: #fff;
+  &:hover:not(:disabled) { background: var(--color-marca-scura); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}

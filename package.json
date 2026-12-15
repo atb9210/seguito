@@ -1,0 +1,40 @@
+{
+  "name": "seguito",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepara": "node scripts/prepara.mjs && npm run -s db:migra && npm run -s db:semina",
+    "dev": "next dev -H 127.0.0.1 -p 3100",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 3100",
+    "script": "node --env-file=.env --conditions=react-server --import tsx",
+    "db:genera": "drizzle-kit generate",
+    "db:migra": "npm run -s script scripts/migra.ts",
+    "db:semina": "npm run -s script scripts/semina.ts",
+    "utente": "npm run -s script scripts/utente.ts",
+    "tipi": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@libsql/client": "0.18.0",
+    "better-auth": "1.7.30",
+    "drizzle-orm": "0.45.4",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "drizzle-kit": "0.31.11",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

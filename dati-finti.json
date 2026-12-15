@@ -1,0 +1,285 @@
+{
+  "nota": "Dati inventati per il mockup. Nessun cliente reale. 'adesso' è l'ora da usare come riferimento.",
+  "adesso": "2026-12-15T11:00:00Z",
+  "contatti": [
+    {
+      "id": "c1",
+      "nome": "Giulia Esempio",
+      "telefono": "+39 000 000 0001",
+      "fase": "trattativa",
+      "valoreCent": 44900,
+      "nonLetti": 2,
+      "ultimoMessaggio": {
+        "id": "m7",
+        "tipo": "ricevuto",
+        "testo": "Quanto costa la spedizione e in quanti giorni arriva?",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T10:48:00Z"
+      },
+      "rispostaEntro": "2026-12-16T10:48:00Z"
+    },
+    {
+      "id": "c2",
+      "nome": "Marco Prova",
+      "telefono": "+39 000 000 0002",
+      "fase": "nuovo",
+      "valoreCent": null,
+      "nonLetti": 1,
+      "ultimoMessaggio": {
+        "id": "m8",
+        "tipo": "ricevuto",
+        "testo": "Salve, vorrei informazioni",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T10:25:00Z"
+      },
+      "rispostaEntro": "2026-12-16T10:25:00Z"
+    },
+    {
+      "id": "c3",
+      "nome": null,
+      "telefono": "+39 000 000 0003",
+      "fase": "nuovo",
+      "valoreCent": null,
+      "nonLetti": 1,
+      "ultimoMessaggio": {
+        "id": "m9",
+        "tipo": "ricevuto",
+        "testo": "",
+        "allegato": "foto",
+        "stato": null,
+        "data": "2026-12-15T10:02:00Z"
+      },
+      "rispostaEntro": "2026-12-16T10:02:00Z"
+    },
+    {
+      "id": "c4",
+      "nome": "Officina Modello",
+      "telefono": "+39 000 000 0004",
+      "fase": "trattativa",
+      "valoreCent": 89800,
+      "nonLetti": 0,
+      "ultimoMessaggio": {
+        "id": "m11",
+        "tipo": "inviato",
+        "testo": "Certo. Mi manda i dati per la fattura?",
+        "allegato": null,
+        "stato": "consegnato",
+        "data": "2026-12-15T09:00:00Z"
+      },
+      "rispostaEntro": "2026-12-16T08:45:00Z"
+    },
+    {
+      "id": "c5",
+      "nome": "Sara Campione",
+      "telefono": "+39 000 000 0005",
+      "fase": "trattativa",
+      "valoreCent": 29900,
+      "nonLetti": 0,
+      "ultimoMessaggio": {
+        "id": "m13",
+        "tipo": "inviato",
+        "testo": "Sì, la chiamo domani alle 10.",
+        "allegato": null,
+        "stato": "errore",
+        "data": "2026-12-15T08:40:00Z"
+      },
+      "rispostaEntro": "2026-12-16T08:30:00Z"
+    },
+    {
+      "id": "c6",
+      "nome": "Luca Demo",
+      "telefono": "+39 000 000 0006",
+      "fase": "vinto",
+      "valoreCent": 54900,
+      "nonLetti": 0,
+      "ultimoMessaggio": {
+        "id": "m15",
+        "tipo": "ricevuto",
+        "testo": "Tutto perfetto, grazie!",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-14T10:00:00Z"
+      },
+      "rispostaEntro": "2026-12-15T10:00:00Z"
+    },
+    {
+      "id": "c7",
+      "nome": "Anna Finta",
+      "telefono": "+39 000 000 0007",
+      "fase": "perso",
+      "valoreCent": 44900,
+      "nonLetti": 0,
+      "ultimoMessaggio": {
+        "id": "m17",
+        "tipo": "inviato",
+        "testo": "Grazie a lei per avermi avvisato.",
+        "allegato": null,
+        "stato": "letto",
+        "data": "2026-12-09T11:00:00Z"
+      },
+      "rispostaEntro": "2026-12-10T10:50:00Z"
+    }
+  ],
+  "messaggi": {
+    "c1": [
+      {
+        "id": "m1",
+        "tipo": "ricevuto",
+        "testo": "Buongiorno, il kit è ancora disponibile?",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T07:50:00Z"
+      },
+      {
+        "id": "m2",
+        "tipo": "inviato",
+        "testo": "Buongiorno Giulia, sì, è disponibile. Le serve per uso personale o per un'officina?",
+        "allegato": null,
+        "stato": "letto",
+        "data": "2026-12-15T07:58:00Z"
+      },
+      {
+        "id": "m3",
+        "tipo": "ricevuto",
+        "testo": "Per la mia officina, lavoriamo su più marche",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T08:09:00Z"
+      },
+      {
+        "id": "m4",
+        "tipo": "nota",
+        "testo": "Officina con 3 persone. Richiamare in settimana.",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T08:15:00Z"
+      },
+      {
+        "id": "m5",
+        "tipo": "inviato",
+        "testo": "Perfetto. Le ho mandato la scheda con le funzioni principali.",
+        "allegato": null,
+        "stato": "letto",
+        "data": "2026-12-15T08:20:00Z"
+      },
+      {
+        "id": "m6",
+        "tipo": "ricevuto",
+        "testo": "Grazie, l'ho vista",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T10:46:00Z"
+      },
+      {
+        "id": "m7",
+        "tipo": "ricevuto",
+        "testo": "Quanto costa la spedizione e in quanti giorni arriva?",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T10:48:00Z"
+      }
+    ],
+    "c2": [
+      {
+        "id": "m8",
+        "tipo": "ricevuto",
+        "testo": "Salve, vorrei informazioni",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T10:25:00Z"
+      }
+    ],
+    "c3": [
+      {
+        "id": "m9",
+        "tipo": "ricevuto",
+        "testo": "",
+        "allegato": "foto",
+        "stato": null,
+        "data": "2026-12-15T10:02:00Z"
+      }
+    ],
+    "c4": [
+      {
+        "id": "m10",
+        "tipo": "ricevuto",
+        "testo": "Possiamo fare due pezzi con fattura?",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T08:45:00Z"
+      },
+      {
+        "id": "m11",
+        "tipo": "inviato",
+        "testo": "Certo. Mi manda i dati per la fattura?",
+        "allegato": null,
+        "stato": "consegnato",
+        "data": "2026-12-15T09:00:00Z"
+      }
+    ],
+    "c5": [
+      {
+        "id": "m12",
+        "tipo": "ricevuto",
+        "testo": "Va bene domani mattina?",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-15T08:30:00Z"
+      },
+      {
+        "id": "m13",
+        "tipo": "inviato",
+        "testo": "Sì, la chiamo domani alle 10.",
+        "allegato": null,
+        "stato": "errore",
+        "data": "2026-12-15T08:40:00Z"
+      }
+    ],
+    "c6": [
+      {
+        "id": "m14",
+        "tipo": "inviato",
+        "testo": "Il pacco risulta consegnato. Tutto bene?",
+        "allegato": null,
+        "stato": "letto",
+        "data": "2026-12-14T08:20:00Z"
+      },
+      {
+        "id": "m15",
+        "tipo": "ricevuto",
+        "testo": "Tutto perfetto, grazie!",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-14T10:00:00Z"
+      }
+    ],
+    "c7": [
+      {
+        "id": "m16",
+        "tipo": "ricevuto",
+        "testo": "Per ora ho scelto un altro prodotto, grazie",
+        "allegato": null,
+        "stato": null,
+        "data": "2026-12-09T10:50:00Z"
+      },
+      {
+        "id": "m17",
+        "tipo": "inviato",
+        "testo": "Grazie a lei per avermi avvisato.",
+        "allegato": null,
+        "stato": "letto",
+        "data": "2026-12-09T11:00:00Z"
+      }
+    ]
+  },
+  "bozze": {
+    "c1": "Buongiorno Giulia, controllo costo e tempi di spedizione per la sua zona e le rispondo a breve. Mi indica il CAP di consegna?",
+    "c2": "Buongiorno Marco, volentieri. Che cosa le interessa sapere e per quale uso le serve?"
+  },
+  "impostazioni": {
+    "istruzioniAi": "Rispondi in italiano, con tono cortese e frasi brevi. Non promettere sconti o date di consegna.",
+    "notificheAttive": true
+  }
+}
