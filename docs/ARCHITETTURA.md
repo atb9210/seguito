@@ -111,12 +111,16 @@ Con più server, più aziende o molte scritture insieme. Cambiano soprattutto `d
 ## Sicurezza
 
 - **Database:** file leggibile solo dall'utente del server. Query parametrizzate, backup cifrati, cancellazione completa di un cliente.
-- **Auth:** registrazione chiusa, 2FA obbligatoria, cookie `HttpOnly` e `Secure`, limite ai tentativi, sessioni revocabili. Primo utente creato da terminale, senza password nel codice.
+- **Auth:** registrazione chiusa, 2FA obbligatoria (tranne con `DEMO=1`), cookie `HttpOnly` e `Secure`, limite ai tentativi, sessioni revocabili. Primo utente creato da terminale, senza password nel codice.
 - **API:** ogni azione controlla prima la sessione, poi l'input. Restituisce solo i campi necessari, senza errori interni. `query.ts` e `interno.ts` non sono raggiungibili dal browser.
 - **Webhook:** firma `X-Hub-Signature-256` verificata sul corpo originale, numero destinatario controllato, dimensione limitata. L'ID univoco blocca doppioni e ripetizioni. Senza secret l'app non parte.
 - **AI:** nessuno strumento e nessun invio: propone una bozza e una persona decide. Riceve solo gli ultimi messaggi, senza numero di telefono. Limite di richieste.
 - **Notifiche:** solo «Nuovo messaggio», senza testo del cliente. Iscrizioni legate all'utente, indirizzi push limitati ai servizi noti.
 - **Hosting:** app in ascolto solo su `localhost`, HTTPS tramite un proxy, chiavi in un file `.env` mai salvato nella repository.
+
+### Demo pubblica
+
+Con `DEMO=1` si entra senza 2FA. In `/api/auth` restano solo entrata, uscita e lettura della sessione, così nessuno cambia la password agli altri. Ogni notte `/api/ripristina`, protetta da `CRON_SECRET`, rimette i dati finti e cancella le sessioni. Da non usare con dati veri.
 
 ### Limiti aperti
 

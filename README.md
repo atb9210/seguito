@@ -4,6 +4,16 @@
 
 **Un CRM per i piccoli negozi che vendono in chat.** Mostra subito chi aspetta una risposta, a che punto è la trattativa e quanto vale.
 
+## Prova la demo
+
+**[seguito-crm.vercel.app](https://seguito-crm.vercel.app)**
+
+| Email | Password |
+|---|---|
+| `demo@example.com` | `seguito-demo-2026` |
+
+L'accesso è condiviso: **non inserire dati veri**, li vedono tutti. I dati finti tornano come all'inizio ogni notte. Nella demo si entra senza codice 2FA.
+
 | | |
 |---|---|
 | **Problema** | Le trattative si perdono tra i messaggi di tutti i giorni |
@@ -17,7 +27,7 @@
 
 - **Chat:** non letti, ricerca, note interne, bozze conservate, avviso quando si chiude la finestra di 24 ore di WhatsApp.
 - **Clienti:** fase e valore di ogni trattativa; la fase si cambia con un tocco.
-- **Accesso:** registrazione chiusa, codice 2FA obbligatorio, limite ai tentativi.
+- **Accesso:** registrazione chiusa, codice 2FA obbligatorio (tranne nella demo), limite ai tentativi.
 
 **Da fare:** bozza di risposta con l'AI, invio reale con l'API ufficiale di WhatsApp, notifiche.
 
